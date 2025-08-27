@@ -1,0 +1,49 @@
+1
+ multimode optical fiber
+2
+Hence, in fiber optics, the signal is light waves.
+3
+describes the range of angles within which light that is incident on the fiber will be transmitted along it.
+4
+Core: The core is the inner part of the optical fibre. It is the medium, which allows the light to pass through it. The core region has the highest refractive index in the optical fibre. The core is made up of Glass or Plastic. Cladding: Cladding is the substance that is covered over the core of the optical fibre.
+5
+Due to its higher refractive index (often somewhat above 1.5), the numerical aperture can then be significantly larger than 1 (for example, 1.3).
+6
+Total internal reflection is a phenomenon of reflection of ray back to the same medium when passing from denser medium to rarer medium in a such away that angle of incidence greater than its critical angle.
+7
+The angle of incidence for which the angle of refraction is 90 degrees is called as the critical angle. 
+8
+waveguide, any of a class of devices that confines and directs the propagation of electromagnetic waves, such as radio waves, infrared rays, and visible light.
+9
+What is the type of fibre used in numerical aperture experiment?
+The type of optical fiber used in such an experiment can be either multimode or single mode.
+10
+The numerical aperture (NA) is a parameter to measure the capabilities of an optical system to gather light; the larger the NA, the wider the angle in which the system can accept light.
+
+
+1
+We use a PIN diode as a high voltage rectifier.
+2
+The charge carriers will flow from the N-type region to the intrinsic region when the PIN diode is unbiased due to charge carrier concentration in a certain region.
+3
+Silicon has widely been used in the PIN diode structures because of the high absorption coefficient and high mobility, large bandgap (1.12 Ev), and its abundance and cheapness.
+4
+This electric field helps in speeding up of the transport of charge carriers from the P to the N region, which results in faster operation of the diode, making it a suitable device for high-frequency operation.
+5
+The bipolar transistor is composed of two closely coupled p-n junctions
+6
+The full form of the pin diode is “Positive-Intrinsic-Negative diode”
+7
+A PIN diode can be defined as: A diode with a wide and undoped intrinsic semiconductor region between a p-type and an n-type semiconductor region.
+8
+ reduces the capacitance between both the regions, thus raising the level of isolation when the PIN diode is reverse biased.
+9
+he only difference between a pin diode and a regular p-n junction diode is the intrinsic layer in the middle of the diode. The depletion zone at the p-n junction shrinks as the PIN diode is subjected to forward bias and current begins to flow through the diode.
+10
+Pure 
+C
+u
+ is already an excellent conductor, since has a partially filled conduction band, furthermore, 
+C
+u
+ forms a metallic crystal as opposed to the covalent crystal of silicon or germanium, so the scheme of using an impurity to donate or accept an electron does not work for copper. In fact adding impurities to copper decrease the conductivity because an impurity tends to scatter electrons, impending the flow of current.
